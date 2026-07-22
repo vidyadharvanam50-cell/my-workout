@@ -1,0 +1,127 @@
+{
+  "incline_db_press": {
+    "id": "0314",
+    "name": "Dumbbell Incline Bench Press",
+    "gifUrl": "https://api.workoutxapp.com/v1/gifs/0314.gif?api-key=wx_c3e4063c241097ae8a5a2c2d6ca28b4c62320d3c9069788bfe630375"
+  },
+  "machine_chest_press": {
+    "id": "0596",
+    "name": "Lever Seated Fly",
+    "gifUrl": "https://api.workoutxapp.com/v1/gifs/0596.gif?api-key=wx_c3e4063c241097ae8a5a2c2d6ca28b4c62320d3c9069788bfe630375"
+  },
+  "cable_fly": {
+    "id": "0227",
+    "name": "Cable Standing Fly",
+    "gifUrl": "https://api.workoutxapp.com/v1/gifs/0227.gif?api-key=wx_c3e4063c241097ae8a5a2c2d6ca28b4c62320d3c9069788bfe630375"
+  },
+  "flat_db_press": {
+    "id": "0289",
+    "name": "Dumbbell Bench Press",
+    "gifUrl": "https://api.workoutxapp.com/v1/gifs/0289.gif?api-key=wx_c3e4063c241097ae8a5a2c2d6ca28b4c62320d3c9069788bfe630375"
+  },
+  "incline_machine_press": {
+    "id": "0598",
+    "name": "Lever Seated Hip Adduction",
+    "gifUrl": "https://api.workoutxapp.com/v1/gifs/0598.gif?api-key=wx_c3e4063c241097ae8a5a2c2d6ca28b4c62320d3c9069788bfe630375"
+  },
+  "pec_deck": {
+    "id": "0593",
+    "name": "Lever Reverse Hyperextension",
+    "gifUrl": "https://api.workoutxapp.com/v1/gifs/0593.gif?api-key=wx_c3e4063c241097ae8a5a2c2d6ca28b4c62320d3c9069788bfe630375"
+  },
+  "seated_db_shoulder_press": {
+    "id": "0387",
+    "name": "Dumbbell Seated Alternate Front Raise",
+    "gifUrl": "https://api.workoutxapp.com/v1/gifs/0387.gif?api-key=wx_c3e4063c241097ae8a5a2c2d6ca28b4c62320d3c9069788bfe630375"
+  },
+  "cable_lateral_raise": {
+    "id": "0178",
+    "name": "Cable Lateral Raise",
+    "gifUrl": "https://api.workoutxapp.com/v1/gifs/0178.gif?api-key=wx_c3e4063c241097ae8a5a2c2d6ca28b4c62320d3c9069788bfe630375"
+  },
+  "rope_triceps_pushdown": {
+    "id": "0201",
+    "name": "Cable Pushdown",
+    "gifUrl": "https://api.workoutxapp.com/v1/gifs/0201.gif?api-key=wx_c3e4063c241097ae8a5a2c2d6ca28b4c62320d3c9069788bfe630375"
+  },
+  "overhead_cable_triceps_ext": {
+    "id": "0194",
+    "name": "Cable Overhead Triceps Extension (rope Attachment)",
+    "gifUrl": "https://api.workoutxapp.com/v1/gifs/0194.gif?api-key=wx_c3e4063c241097ae8a5a2c2d6ca28b4c62320d3c9069788bfe630375"
+  },
+  "lat_pulldown": {
+    "id": "0150",
+    "name": "Cable Bar Lateral Pulldown",
+    "gifUrl": "https://api.workoutxapp.com/v1/gifs/0150.gif?api-key=wx_c3e4063c241097ae8a5a2c2d6ca28b4c62320d3c9069788bfe630375"
+  },
+  "seated_cable_row": {
+    "id": "0204",
+    "name": "Cable Rear Drive",
+    "gifUrl": "https://api.workoutxapp.com/v1/gifs/0204.gif?api-key=wx_c3e4063c241097ae8a5a2c2d6ca28b4c62320d3c9069788bfe630375"
+  },
+  "straight_arm_pulldown": {
+    "id": "0238",
+    "name": "Cable Straight Arm Pulldown",
+    "gifUrl": "https://api.workoutxapp.com/v1/gifs/0238.gif?api-key=wx_c3e4063c241097ae8a5a2c2d6ca28b4c62320d3c9069788bfe630375"
+  },
+  "reverse_pec_deck": {
+    "id": "0154",
+    "name": "Cable Cross-over Reverse Fly",
+    "gifUrl": "https://api.workoutxapp.com/v1/gifs/0154.gif?api-key=wx_c3e4063c241097ae8a5a2c2d6ca28b4c62320d3c9069788bfe630375"
+  },
+  "db_cable_curl": {
+    "id": "0294",
+    "name": "Dumbbell Biceps Curl",
+    "gifUrl": "https://api.workoutxapp.com/v1/gifs/0294.gif?api-key=wx_c3e4063c241097ae8a5a2c2d6ca28b4c62320d3c9069788bfe630375"
+  },
+  "hammer_curl": {
+    "id": "0165",
+    "name": "Cable Hammer Curl (with Rope)",
+    "gifUrl": "https://api.workoutxapp.com/v1/gifs/0165.gif?api-key=wx_c3e4063c241097ae8a5a2c2d6ca28b4c62320d3c9069788bfe630375"
+  },
+  "leg_press": {
+    "id": "0739",
+    "name": "Sled 45\u00b0 Leg Press",
+    "gifUrl": "https://api.workoutxapp.com/v1/gifs/0739.gif?api-key=wx_c3e4063c241097ae8a5a2c2d6ca28b4c62320d3c9069788bfe630375"
+  },
+  "romanian_deadlift": {
+    "id": "0085",
+    "name": "Barbell Romanian Deadlift",
+    "gifUrl": "https://api.workoutxapp.com/v1/gifs/0085.gif?api-key=wx_c3e4063c241097ae8a5a2c2d6ca28b4c62320d3c9069788bfe630375"
+  },
+  "bulgarian_split_squat": {
+    "id": "0097",
+    "name": "Barbell Side Split Squat V. 2",
+    "gifUrl": "https://api.workoutxapp.com/v1/gifs/0097.gif?api-key=wx_c3e4063c241097ae8a5a2c2d6ca28b4c62320d3c9069788bfe630375"
+  },
+  "calf_raise": {
+    "id": "0088",
+    "name": "Barbell Seated Calf Raise",
+    "gifUrl": "https://api.workoutxapp.com/v1/gifs/0088.gif?api-key=wx_c3e4063c241097ae8a5a2c2d6ca28b4c62320d3c9069788bfe630375"
+  },
+  "hack_squat": {
+    "id": "0046",
+    "name": "Barbell Hack Squat",
+    "gifUrl": "https://api.workoutxapp.com/v1/gifs/0046.gif?api-key=wx_c3e4063c241097ae8a5a2c2d6ca28b4c62320d3c9069788bfe630375"
+  },
+  "leg_extension": {
+    "id": "0603",
+    "name": "Lever Shoulder Press",
+    "gifUrl": "https://api.workoutxapp.com/v1/gifs/0603.gif?api-key=wx_c3e4063c241097ae8a5a2c2d6ca28b4c62320d3c9069788bfe630375"
+  },
+  "cable_crunch": {
+    "id": "0175",
+    "name": "Cable Kneeling Crunch",
+    "gifUrl": "https://api.workoutxapp.com/v1/gifs/0175.gif?api-key=wx_c3e4063c241097ae8a5a2c2d6ca28b4c62320d3c9069788bfe630375"
+  },
+  "hanging_knee_raise": {
+    "id": "0010",
+    "name": "Assisted Hanging Knee Raise With Throw Down",
+    "gifUrl": "https://api.workoutxapp.com/v1/gifs/0010.gif?api-key=wx_c3e4063c241097ae8a5a2c2d6ca28b4c62320d3c9069788bfe630375"
+  },
+  "assisted_pull_up": {
+    "id": "0017",
+    "name": "Assisted Pull-up",
+    "gifUrl": "https://api.workoutxapp.com/v1/gifs/0017.gif?api-key=wx_c3e4063c241097ae8a5a2c2d6ca28b4c62320d3c9069788bfe630375"
+  }
+}

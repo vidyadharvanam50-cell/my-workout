@@ -1,0 +1,61 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+model Profile {
+  id                String   @id @default(uuid())
+  name              String   @default("Vidhu Vanam")
+  age               Int      @default(23)
+  heightCm          Int      @map("height_cm") @default(183)
+  startWeightKg     Float    @map("start_weight_kg") @default(110.0)
+  currentWeightKg   Float    @map("current_weight_kg") @default(98.5)
+  targetMilestoneKg Float    @map("target_milestone_kg") @default(95.0)
+  goal              String   @default("Body Recomposition")
+  programName       String   @map("program_name") @default("6-Day Push / Pull / Legs Split")
+  updatedAt         DateTime @updatedAt @map("updated_at")
+
+  @@map("profiles")
+}
+
+model WorkoutHistory {
+  id           String   @id
+  day          String
+  date         String
+  completedAt  DateTime @default(now()) @map("completed_at")
+  exerciseLogs Json     @default("{}") @map("exercise_logs")
+
+  @@map("workout_history")
+}
+
+model BodyMeasurement {
+  id        String   @id
+  date      String
+  weightKg  Float    @map("weight_kg")
+  waistCm   Float?   @map("waist_cm")
+  chestCm   Float?   @map("chest_cm")
+  armsCm    Float?   @map("arms_cm")
+  thighCm   Float?   @map("thigh_cm")
+  notes     String?
+  createdAt DateTime @default(now()) @map("created_at")
+
+  @@map("body_measurements")
+}
+
+model Settings {
+  id                    Int     @id @default(1)
+  restTimerAutoStart    Boolean @default(true) @map("rest_timer_auto_start")
+  audioChimeEnabled     Boolean @default(true) @map("audio_chime_enabled")
+  hapticFeedbackEnabled Boolean @default(true) @map("haptic_feedback_enabled")
+  defaultRestSeconds    Int     @default(120) @map("default_rest_seconds")
+
+  @@map("settings")
+}

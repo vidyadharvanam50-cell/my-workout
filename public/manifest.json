@@ -1,0 +1,21 @@
+{
+  "short_name": "Gym Companion",
+  "name": "Aesthetic Gym Companion - Vidhu Vanam",
+  "icons": [
+    {
+      "src": "pwa-192x192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "pwa-512x512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0B0D10",
+  "theme_color": "#0B0D10",
+  "display": "standalone",
+  "orientation": "portrait"
+}

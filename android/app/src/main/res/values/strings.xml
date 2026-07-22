@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Aesthetic Gym Companion</string>
+    <string name="title_activity_main">Aesthetic Gym Companion</string>
+    <string name="package_name">com.vidhuvanam.gym</string>
+    <string name="custom_url_scheme">com.vidhuvanam.gym</string>
+</resources>

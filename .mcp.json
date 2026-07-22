@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "supabase": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@supabase/mcp-server"
+      ],
+      "env": {
+        "SUPABASE_PROJECT_REF": "kfcrelgxvwoqoobwiban",
+        "SUPABASE_URL": "https://kfcrelgxvwoqoobwiban.supabase.co"
+      },
+      "url": "https://mcp.supabase.com/mcp?project_ref=kfcrelgxvwoqoobwiban",
+      "transport": "http"
+    }
+  }
+}
